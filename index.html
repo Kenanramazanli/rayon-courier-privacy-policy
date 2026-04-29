@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Məxfilik Siyasəti - Rayon Kuryer</title>
+  <style>
+    :root {
+      --primary: #10b981;
+      --primary-dark: #059669;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --card: #ffffff;
+      --border: #e5e7eb;
+      --note-bg: #f0fdf4;
+      --note-border: #bbf7d0;
+      --note-text: #166534;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #ecfdf5 0%, #eff6ff 50%, #f5f3ff 100%);
+      color: var(--text);
+    }
+
+    .wrapper {
+      max-width: 920px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      overflow: hidden;
+    }
+
+    .hero {
+      padding: 40px 32px 28px;
+      background: linear-gradient(135deg, #10b981 0%, #3b82f6 100%);
+      color: white;
+    }
+
+    .brand {
+      font-size: 14px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      opacity: .95;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 36px;
+      line-height: 1.15;
+    }
+
+    .subtitle {
+      margin-top: 12px;
+      font-size: 17px;
+      line-height: 1.6;
+      color: rgba(255,255,255,.92);
+      max-width: 720px;
+    }
+
+    .content {
+      padding: 32px;
+    }
+
+    .section {
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 22px;
+      color: var(--primary-dark);
+    }
+
+    p {
+      margin: 0 0 12px;
+      line-height: 1.75;
+    }
+
+    ul, ol {
+      margin: 0;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      line-height: 1.7;
+    }
+
+    .note {
+      background: var(--note-bg);
+      border: 1px solid var(--note-border);
+      color: var(--note-text);
+      padding: 16px 18px;
+      border-radius: 16px;
+      margin-top: 12px;
+      line-height: 1.7;
+    }
+
+    .footer {
+      margin-top: 18px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--primary-dark);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width:640px){
+      .wrapper {
+        margin: 16px auto;
+        padding: 12px;
+      }
+
+      .hero {
+        padding: 28px 20px 22px;
+      }
+
+      .content {
+        padding: 22px 18px;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
+
+      h2 {
+        font-size: 20px;
+      }
+
+      .subtitle {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="card">
+
+    <div class="hero">
+      <div class="brand">Rayon Kuryer</div>
+      <h1>Məxfilik Siyasəti</h1>
+      <div class="subtitle">
+        Rayon Kuryer tətbiqi kuryerlərin sifarişləri qəbul etməsi, çatdırmaları yerinə yetirməsi,
+        lokasiya əsasında marşrutu izləməsi və iş fəaliyyətini idarə etməsi üçün hazırlanıb.
+        Bu səhifədə hansı məlumatların toplandığı, necə istifadə edildiyi, necə qorunduğu və
+        necə silindiyi izah olunur.
+      </div>
+    </div>
+
+    <div class="content">
+
+      <div class="section">
+        <h2>Toplanan məlumatlar</h2>
+        <ul>
+          <li>Kuryer adı və soyadı</li>
+          <li>Telefon nömrəsi</li>
+          <li>E-poçt ünvanı</li>
+          <li>Giriş üçün autentifikasiya məlumatları</li>
+          <li>Canlı lokasiya məlumatı (GPS)</li>
+          <li>Sifariş və çatdırılma məlumatları</li>
+          <li>Müştəri adı, telefon nömrəsi və ünvanı</li>
+          <li>Kuryerin aktiv / qeyri-aktiv statusu</li>
+          <li>Cihaz bildiriş tokeni</li>
+        </ul>
+
+        <div class="note">
+          Kuryer hesabı tətbiq daxilində istifadəçi tərəfindən yaradılmır.
+          Hesab idarəçi tərəfindən yaradılır və kuryerə təqdim olunur.
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Məlumatlardan istifadə məqsədi</h2>
+        <ul>
+          <li>Kuryer hesabına girişin təmin edilməsi</li>
+          <li>Sifarişlərin kuryerə yönləndirilməsi</li>
+          <li>Çatdırılma prosesinin izlənməsi</li>
+          <li>Canlı lokasiya əsasında marşrutun göstərilməsi</li>
+          <li>Müştəri sifarişlərinin düzgün çatdırılması</li>
+          <li>Bildirişlərin göndərilməsi</li>
+          <li>Texniki problemlərin aradan qaldırılması</li>
+          <li>Xidmət keyfiyyətinin yaxşılaşdırılması</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Bildirişlər</h2>
+        <p>
+          Rayon Kuryer tətbiqi yeni sifarişlər, sifariş dəyişiklikləri,
+          çatdırılma yenilikləri və sistem bildirişləri göndərə bilər.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Lokasiya məlumatı</h2>
+        <p>
+          Rayon Kuryer tətbiqi sifarişlərin düzgün çatdırılması və kuryerin
+          marşrut üzrə yönləndirilməsi üçün cihazın GPS lokasiya məlumatından istifadə edə bilər.
+        </p>
+
+        <p>
+          Lokasiya məlumatı yalnız xidmət göstərilməsi məqsədilə istifadə olunur.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Məlumatların paylaşılması</h2>
+        <p>
+          Rayon Kuryer istifadəçi məlumatlarını üçüncü tərəflərə satmır.
+          Məlumatlar yalnız xidmətin göstərilməsi üçün zəruri hallarda istifadə olunur.
+        </p>
+
+        <p>
+          Məlumatlar Google Firebase, Google Cloud və xəritə xidmətləri vasitəsilə emal oluna bilər.
+          Lazım olan məlumatlar səlahiyyətli idarəçilər, restoranlar və müştərilər ilə paylaşılır.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Məlumatların saxlanılması və qorunması</h2>
+        <p>
+          İstifadəçi və sifariş məlumatları təhlükəsiz şəkildə saxlanılır və
+          icazəsiz girişdən qorunur.
+        </p>
+
+        <p>
+          Məlumatlar xidmətin göstərilməsi, təhlükəsizlik, dəstək və qanuni
+          öhdəliklər üçün lazım olan müddət ərzində saxlanıla bilər.
+        </p>
+
+        <p>
+          Bəzi məlumatlar daha sürətli işləmə üçün cihazda müvəqqəti lokal keş kimi saxlanıla bilər.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Hesabın və məlumatların silinməsi</h2>
+        <p>
+          Kuryer hesabı istifadəçi tərəfindən yaradılmadığı üçün hesabın bağlanması
+          və məlumatların silinməsi müraciət əsasında aparılır.
+        </p>
+
+        <p>
+          Müraciət üçün aşağıdakı e-poçt ünvanı ilə əlaqə saxlaya bilərsiniz:
+        </p>
+
+        <p>
+          <a href="mailto:kenanramazanli@hotmail.com">kenanramazanli@hotmail.com</a>
+        </p>
+
+        <p>Müraciətdə aşağıdakılar qeyd olunmalıdır:</p>
+
+        <ol>
+          <li>Kuryer adı</li>
+          <li>Telefon nömrəsi</li>
+          <li>Giriş üçün istifadə olunan e-poçt</li>
+          <li>Tələbin qısa izahı</li>
+        </ol>
+
+        <div class="note">
+          Bəzi məlumatlar qanuni öhdəliklər və təhlükəsizlik səbəbilə müəyyən müddət saxlanıla bilər.
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>İstifadəçi hüquqları</h2>
+        <p>
+          İstifadəçi öz hesab məlumatlarının düzəldilməsini istəyə,
+          hesabın bağlanmasını və məlumatların silinməsini tələb edə bilər.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Əlaqə</h2>
+        <p>
+          Məxfiliklə bağlı sual və ya müraciət üçün:
+        </p>
+
+        <p>
+          <a href="mailto:kenanramazanli@hotmail.com">kenanramazanli@hotmail.com</a>
+        </p>
+      </div>
+
+      <div class="footer">
+        Son yenilənmə: 2026
+      </div>
+
+    </div>
+  </div>
+</div>
+</body>
+</html>
